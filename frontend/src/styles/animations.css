@@ -1,0 +1,23 @@
+@keyframes spin    { to { transform: rotate(360deg); } }
+@keyframes spinR   { to { transform: rotate(-360deg); } }
+@keyframes pulse   { 0%,100%{opacity:.65;transform:scale(1)} 50%{opacity:1;transform:scale(1.07)} }
+@keyframes breathe { 0%,100%{opacity:.28} 50%{opacity:.7} }
+@keyframes blink   { 0%,100%{opacity:1} 50%{opacity:.15} }
+@keyframes scanSweep { 0%{top:-3px} 100%{top:100%} }
+@keyframes glitch {
+  0%,90%,100% { transform: translate3d(0,0,0) skewX(0deg); }
+  91%          { transform: translate3d(-3px,0,0) skewX(-3deg); }
+  93%          { transform: translate3d(3px,0,0)  skewX(3deg); }
+  95%          { transform: translate3d(-1px,0,0) skewX(0deg); }
+}
+@keyframes fadeUp  { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:none} }
+@keyframes fadeIn  { from{opacity:0} to{opacity:1} }
+@keyframes arcPulse {
+  0%,100%{box-shadow:0 0 28px var(--cyan),0 0 56px rgba(0,212,255,.5),0 0 100px rgba(0,212,255,.22),inset 0 0 28px rgba(0,212,255,.1)}
+  50%    {box-shadow:0 0 50px var(--cyan),0 0 100px rgba(0,212,255,.72),0 0 160px rgba(0,212,255,.32),inset 0 0 50px rgba(0,212,255,.18)}
+}
+@keyframes rippleOut {
+  0%  {transform:translate(-50%,-50%) scale(.2);opacity:.9}
+  100%{transform:translate(-50%,-50%) scale(4);opacity:0}
+}
+@keyframes dataScroll { 0%{transform:translateY(0)} 100%{transform:translateY(-50%)} }

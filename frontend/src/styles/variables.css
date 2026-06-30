@@ -1,0 +1,29 @@
+:root {
+  --cyan:         #00d4ff;
+  --cyan-dim:     #0099bb;
+  --cyan-bright:  #60f0ff;
+  --cyan-glow:    rgba(0,212,255,0.45);
+  --cyan-faint:   rgba(0,212,255,0.06);
+  --orange:       #ff6a00;
+  --orange-glow:  rgba(255,106,0,0.5);
+  --green:        #00ffb3;
+  --green-glow:   rgba(0,255,179,0.4);
+  --amber:        #ffc107;
+  --red:          #ff1744;
+  --dark:         #00050e;
+  --dark-mid:     #010c1a;
+  --glass-bg:     rgba(0,25,55,0.18);
+  --glass-border: rgba(0,212,255,0.18);
+  --font-hud:  'Orbitron','Courier New',monospace;
+  --font-body: 'Rajdhani',sans-serif;
+  --font-mono: 'Share Tech Mono','Courier New',monospace;
+  --text-main:  #b8e8ff;
+  --text-dim:   #2a6278;
+  --topbar-h:    38px;
+  --bottombar-h: 38px;
+  --glow-sm:  0 0 8px var(--cyan-glow);
+  --glow-md:  0 0 18px var(--cyan-glow), 0 0 36px rgba(0,212,255,0.1);
+  --glow-lg:  0 0 32px var(--cyan-glow), 0 0 64px rgba(0,212,255,0.16);
+  --t-fast: 110ms ease;
+  --t-med:  240ms ease;
+}
